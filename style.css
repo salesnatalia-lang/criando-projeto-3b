@@ -1,0 +1,15 @@
+.container{
+    display: flex;
+    background: #fffff0;
+    width: 80%;
+}
+
+h1{
+    font-size: 40px;
+    margin: 20px;
+}
+
+h2{
+    font-size: 30px;
+    text-align: center;
+}
